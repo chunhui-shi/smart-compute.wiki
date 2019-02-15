@@ -1,0 +1,57 @@
+There are many interesting research papers about how to apply deep learning to database/computation. And these papers can be categorized into several topics:
+
+## Visionary, Survey
+
+* [Database Meets Deep Learning: Challenges and Opportunities]() (SIGMOD 2016)
+
+This paper discusses how database technologies benefit deep learning and how deep learning could be applied to database. Other than NLP could be used for query interface, the authors suggest query planning could be a focusing area.
+
+*  [SageDB: A Learned Database System](https://github.com/chunhui-shi/smart-compute/blob/master/paper/SageDB-%20A%20Learned%20Database%20System.pdf) (CIDR 2019)
+
+## Optimizer 
+
+The extreme(ideal) is to use a deep learning model to replace traditional optimizer which could learn from its own history.
+
+* [Towards a Hands-Free Query Optimizer through Deep Learning](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Towards%20a%20Hands-Free%20Query%20Optimizer%20through%20Deep%20Learning.pdf) [CIDR 2019]
+
+
+More researches focuses some challenges to be solved in specific areas
+
+### 1, Join Ordering 
+
+Join ordering could be very critical to query performance. These are the interesting researches:
+ 
+*  [Learning to Optimize Join Queries With Deep Reinforcement Learning](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Learning%20to%20Optimize%20Join%20Queries%20With%20Deep%20Reinforcement%20Learning.pdf) [Sanjay Krishnan, Berkeley, U of Chicago]
+ 
+This paper suggested to use reinforcement learning model to score each join, and these scores could be the input to be taken by a regular optimizer as "Parametric Query Optimization". The implementation was applied to Calcite, SparkSQL.
+
+*  [Deep Reinforcement Learning for Join Order Enumeration](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Deep%20reinforcement%20learning%20for%20join%20order%20enumeration.pdf) [aiDM 2018]
+
+This paper uses an vector representation for plan states and define a action sets for each states, then a policy (policy gradient method) will give each action a score. The reinforcement learning will be used to optimizing the policy at each episode.
+
+### 2, Cost Model
+
+
+### 3, Cardinality Estimation
+
+*  [Learned Cardinalities: Estimating Correlated Joins with Deep Learning](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Learning%20to%20Optimize%20Join%20Queries%20With%20Deep%20Reinforcement%20Learning.pdf)(CIDR 2019)
+
+*  [Estimating Join Selectivities using Bandwidth-Optimized Kernel Density Models](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Estimating%20Join%20Selectivities%20using%20Bandwidth-Optimized%20Kernel%20Density%20Models.pdf)(VLDB 2017)
+
+### 4, Index Selection or Creation On-fly
+
+### 5, Data structure, Data Layout/Format
+
+* [The Case for Learned Index Structures](https://github.com/chunhui-shi/smart-compute/blob/master/paper/The%20Case%20for%20Learned%20Index%20Structures.pdf) (SIGMOD 2018, google)
+
+* [The Data Calculator∗ - Data Structure Design and Cost Synthesis from First Principles and Learned Cost Models](https://github.com/chunhui-shi/smart-compute/blob/master/paper/The%20Data%20Calculator%E2%88%97%20-%20Data%20Structure%20Design%20and%20Cost%20Synthesis%20from%20First%20Principles%20and%20Learned%20Cost%20Models.pdf) (SIGMOD 2018, Harvard)
+
+> A set of design primitives is defined for data layout; the computation cost model could be learned to adapt to hardware and data profiles.
+
+### 6, Execution
+
+* [Using Machine Learning to Optimize Parallelism in Big Data Applications](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Using%20Machine%20Learning%20to%20Optimize%20Parallelism%20in%20Big%20Data%20Applications.pdf)(Future Gener. Comput. Syst. 2017)
+
+* [Database Learning- Toward a Database that Becomes Smarter Every Time](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Database%20Learning-%20Toward%20a%20Database%20that%20Becomes%20Smarter%20Every%20Time.pdf) (SIGMOD 2017)
+
+### 7, Resource Management, Scheduler, 
