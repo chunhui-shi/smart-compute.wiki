@@ -14,8 +14,14 @@ There are many interesting research papers about how to apply deep learning to d
 
 ## Self Managing Data systems
 
+Self managing databases is a field that has been studied for very long time. Basically it is to easy the management and tuning of databases.  
+
+* [Self-Driving Database Management Systems](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Self-Driving%20Database%20Management%20Systems.pdf) (CIDR 2017)
+
+> 
+
 * []()
-* []()
+
 ## Machine Learning for Query Processing (Planning, optimizing, execution) 
 
 The extreme(ideal) is to use a deep learning model to replace traditional optimizer which could learn from its own history.
@@ -23,7 +29,7 @@ The extreme(ideal) is to use a deep learning model to replace traditional optimi
 * [Towards a Hands-Free Query Optimizer through Deep Learning](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Towards%20a%20Hands-Free%20Query%20Optimizer%20through%20Deep%20Learning.pdf) [CIDR 2019]
 
 
-More researches focuses some challenges to be solved in specific areas
+More research focuses on specific challenges to be solved in specific areas
 
 ### 1, Join Ordering 
 
@@ -31,24 +37,25 @@ Join ordering could be very critical to query performance. These are the interes
  
 *  [Learning to Optimize Join Queries With Deep Reinforcement Learning](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Learning%20to%20Optimize%20Join%20Queries%20With%20Deep%20Reinforcement%20Learning.pdf) [Sanjay Krishnan, Berkeley, U of Chicago]
  
-This paper suggested to use reinforcement learning model to score each join, and these scores could be the input to be taken by a regular optimizer as "Parametric Query Optimization". The implementation was applied to Calcite, SparkSQL.
+>It is interesting to know that the implementation described in this paper was applied on 'realistic' systems like Calcite, SparkSQL. It suggested to use reinforcement learning model to score each join, and these scores could be the input to be taken by a regular optimizer as "Parametric Query Optimization". 
 
 *  [Deep Reinforcement Learning for Join Order Enumeration](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Deep%20reinforcement%20learning%20for%20join%20order%20enumeration.pdf) [aiDM 2018]
 
-This paper uses an vector representation for plan states and define a action sets for each states, then a policy (policy gradient method) will give each action a score. The reinforcement learning will be used to optimizing the policy at each episode.
+>This paper uses an vector representation for plan states and define a action sets for each states, then a policy (policy gradient method) will give each action a score. The reinforcement learning will be used to optimizing the policy at each episode.
 
-### 2, Cost Model
-
-
-### 3, Cardinality Estimation
+### 2, Cost Model and Cardinality Estimation
 
 *  [Learned Cardinalities: Estimating Correlated Joins with Deep Learning](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Learning%20to%20Optimize%20Join%20Queries%20With%20Deep%20Reinforcement%20Learning.pdf)(CIDR 2019)
 
 *  [Estimating Join Selectivities using Bandwidth-Optimized Kernel Density Models](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Estimating%20Join%20Selectivities%20using%20Bandwidth-Optimized%20Kernel%20Density%20Models.pdf)(VLDB 2017)
 
-### 4, Index Selection or Creation On-fly
+* [Towards a Learning Optimizer for Shared Clouds](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Towards%20a%20Learning%20Optimizer%20for%20Shared%20Clouds.pdf) (PVLDB 2018)
 
-### 5, Data structure, Data Layout/Format
+> This Microsoft paper present a machine learning approach for estimating intermediate cardinalities. This approach is to estimate cardinality at each point of a query graph by using many small models (instead of one giant model), and incorporate this approach with optimizer in production via offline workload analysis, parallel training, and annotations for future queries.
+
+### 3, Index Selection or Creation 
+
+### 4, Data structure, Data Layout/Format
 
 * [The Case for Learned Index Structures](https://github.com/chunhui-shi/smart-compute/blob/master/paper/The%20Case%20for%20Learned%20Index%20Structures.pdf) (SIGMOD 2018, google)
 
@@ -56,11 +63,18 @@ This paper uses an vector representation for plan states and define a action set
 
 > A set of design primitives is defined for data layout; the computation cost model could be learned to adapt to hardware and data profiles.
 
-### 6, Execution
+### 5, Execution
 
 * [Using Machine Learning to Optimize Parallelism in Big Data Applications](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Using%20Machine%20Learning%20to%20Optimize%20Parallelism%20in%20Big%20Data%20Applications.pdf)(Future Gener. Comput. Syst. 2017)
 
+>
+
 * [Database Learning- Toward a Database that Becomes Smarter Every Time](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Database%20Learning-%20Toward%20a%20Database%20that%20Becomes%20Smarter%20Every%20Time.pdf) (SIGMOD 2017)
 
-## 7, Resource/Workload Prediction & Management, Scheduler
+>
+
+* [Cuttlefish: A Lightweight Primitive for Adaptive Query Processing](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Cuttlefish-%20A%20Lightweight%20Primitive%20for%20Adaptive%20Query%20Processing.pdf) ()
+
+
+## Resource/Workload Prediction & Management, Scheduler
 
