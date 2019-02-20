@@ -4,11 +4,19 @@ There are many interesting research papers about how to apply deep learning to d
 
 * [Database Meets Deep Learning: Challenges and Opportunities]() (SIGMOD 2016)
 
-This paper discusses how database technologies benefit deep learning and how deep learning could be applied to database. Other than NLP could be used for query interface, the authors suggest query planning could be a focusing area.
+>This paper discusses how database technologies benefit deep learning and how deep learning could be applied to database. Other than NLP could be used for query interface, The authors suggest (parametric) query planning could use deep learning to discover the optimal. Also for some special DB applications (knowledge base and crowdsourcing) and DB data type(spatial and temporal) DL could be applicable. The authors discuss these DB tech. could be applied to help deep learning: operation scheduling, e.g. cost model concept in DB, memory management(caching, paging, locality) in standalone case; Parallelism, consistency, Fault tolerance in distributed training case. could be an area where applying deep learning could be helpful.
 
-*  [SageDB: A Learned Database System](https://github.com/chunhui-shi/smart-compute/blob/master/paper/SageDB-%20A%20Learned%20Database%20System.pdf) (CIDR 2019)
+* [Machine Learning Meets Databases](https://www.researchgate.net/publication/313228628_Machine_Learning_Meets_Databases) (Datenbank-Spektrum 2017)
 
-## Optimizer 
+> This invited paper in a Germany local conference discusses machine learning functionality on database systems, include libraries, extension to SQL language, optimizers to support both linear and relational algebra. As to machine learning FOR database systems, resource/workload prediction, physical design, storage layout, automatic indexing were mentioned.
+
+* [SageDB: A Learned Database System](https://github.com/chunhui-shi/smart-compute/blob/master/paper/SageDB-%20A%20Learned%20Database%20System.pdf) (CIDR 2019)
+
+## Self Managing Data systems
+
+* []()
+* []()
+## Machine Learning for Query Processing (Planning, optimizing, execution) 
 
 The extreme(ideal) is to use a deep learning model to replace traditional optimizer which could learn from its own history.
 
@@ -54,4 +62,5 @@ This paper uses an vector representation for plan states and define a action set
 
 * [Database Learning- Toward a Database that Becomes Smarter Every Time](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Database%20Learning-%20Toward%20a%20Database%20that%20Becomes%20Smarter%20Every%20Time.pdf) (SIGMOD 2017)
 
-### 7, Resource Management, Scheduler, 
+## 7, Resource/Workload Prediction & Management, Scheduler
+
