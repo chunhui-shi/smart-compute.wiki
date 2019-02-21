@@ -12,6 +12,8 @@ There are many interesting research papers about how to apply deep learning to d
 
 * [SageDB: A Learned Database System](https://github.com/chunhui-shi/smart-compute/blob/master/paper/SageDB-%20A%20Learned%20Database%20System.pdf) (CIDR 2019)
 
+> SageDB is from google in Jan. 2019 and gained a lot attractions. This visionary paper argues that models can replace core components of database systems include index structures, sort algorithms and even query executor. The highlights of this research are: an RL based scheduling system which uses graph neural network to encode scheduling algorithms; A differentiable cost model modified from Selinger model then combine with other measures - exception and outlier list; With a cumulative distribution function(CDF), which could help sorting algorithm to roughly find the position of one item(bucket), then use regular sort algorithm to handle items in a bucket locally.
+
 ## Self Managing Data systems
 
 Self managing databases is a field that has been studied for very long time. Basically it is to easy the management and tuning of databases.  
