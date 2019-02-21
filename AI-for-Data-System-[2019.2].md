@@ -14,22 +14,23 @@ There are many interesting research papers about how to apply deep learning to d
 
 > SageDB is from google in Jan. 2019 and gained a lot attractions. This visionary paper argues that models can replace core components of database systems include index structures, sort algorithms and even query executor. The highlights of this research are: an RL based scheduling system which uses graph neural network to encode scheduling algorithms; A differentiable cost model modified from Selinger model then combine with other measures - exception and outlier list; With a cumulative distribution function(CDF), which could help sorting algorithm to roughly find the position of one item(bucket), then use regular sort algorithm to handle items in a bucket locally.
 
-## Self Managing Data systems
+## Automatic Database Management Systems
 
-Self managing databases is a field that has been studied for very long time. Basically it is to easy the management and tuning of databases.  
+Self managing database is a field that has been studied for very long time. Basically it is to easy the management and tuning of databases.  
 
 * [Self-Driving Database Management Systems](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Self-Driving%20Database%20Management%20Systems.pdf) (CIDR 2017)
 
 > 
 
-* []()
+* [Automatic Database Management System Tuning Through Large-scale Machine Learning](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Automatic%20Database%20Management%20System%20Tuning%20Through%20Large-scale%20Machine%20Learning.pdf) (SIGMOD 2017)
+
+> A DB tuning tool OtterTune is introduced in this paper from CMU. The idea of OtterTune is to maintain a ML model trained by previous tunings, then use the model to select most important knobs and settings, map workload with previous workloads. The implementation is done on MySQL, Postgres, and Vector(OLAP). The homepage of this research project is [here].(https://db.cs.cmu.edu/projects/ottertune/)
 
 ## Machine Learning for Query Processing (Planning, optimizing, execution) 
 
 The extreme(ideal) is to use a deep learning model to replace traditional optimizer which could learn from its own history.
 
 * [Towards a Hands-Free Query Optimizer through Deep Learning](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Towards%20a%20Hands-Free%20Query%20Optimizer%20through%20Deep%20Learning.pdf) [CIDR 2019]
-
 
 More research focuses on specific challenges to be solved in specific areas
 
@@ -80,3 +81,6 @@ Join ordering could be very critical to query performance. These are the interes
 
 ## Resource/Workload Prediction & Management, Scheduler
 
+* [Query-basedWorkload Forecasting for Self-Driving Database Management Systems](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Query-based%20Workload%20Forecasting%20for%20Self-Driving%20Database%20Management%20Systems.pdf) (SIGMOD 2018)
+
+> 
