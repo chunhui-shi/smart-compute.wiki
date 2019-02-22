@@ -1,4 +1,5 @@
-There are many interesting research papers about how to apply deep learning to database/computation. And these papers can be categorized into several topics:
+This is a collection of interesting papers/materials about applying machine learning to database/computation.
+
 
 ## Visionary, Survey
 
@@ -20,7 +21,7 @@ Self managing database is a field that has been studied for very long time. Basi
 
 * [Self-Driving Database Management Systems](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Self-Driving%20Database%20Management%20Systems.pdf) (CIDR 2017)
 
-> 
+> An novel DBMS [Peloton](https://pelotondb.io/) is presented since previous works that could automatically choose best logical/physical design of a database, such as indexes, partitioning schemes, data organization or materialized views, parameters for applications are either done by an external tuning tool or focus on only one problem. In Peloton architecture, by monitoring database system's workload (queries' runtime metrics and logical semantics), the system first classify the workload then train workload forecasting models of RNNs so the system could prepare for workload fluctuations. Then the third component of Peloton, control framework searches for an action could be taken to improve performance using RHCM(receding-horizon control model) which is to search a best action sequence that could minimize the objective function at each time epoch, but it only apply the first action of the sequence, and repeat this process in next epoch.
 
 * [Automatic Database Management System Tuning Through Large-scale Machine Learning](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Automatic%20Database%20Management%20System%20Tuning%20Through%20Large-scale%20Machine%20Learning.pdf) (SIGMOD 2017)
 
@@ -31,6 +32,8 @@ Self managing database is a field that has been studied for very long time. Basi
 The extreme(ideal) is to use a deep learning model to replace traditional optimizer which could learn from its own history.
 
 * [Towards a Hands-Free Query Optimizer through Deep Learning](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Towards%20a%20Hands-Free%20Query%20Optimizer%20through%20Deep%20Learning.pdf) [CIDR 2019]
+
+> This vision paper discusses possible solutions to two challenges when apply DL technology to optimizer: DRL requires large training data and especially the training requires providing rewards which is usually latency of a query which is expensive to collect; the query plan search space is so huge that a naive application of DRL could not address many aspects, e.g. join order enumeration, capture physical operator and access path choosing. This paper reviews [reJOIN](), a DRL based join order enumerator which can help to reduce search space but the cost of training DRL model is huge, e.g. 72 hours of training. This paper suggests using 'learning from demonstration' to solve the training requirements which is to have the model to mimic an "expert" (e..g. current traditional optimizer) and if the model could mimic the expert well it could start to evolve itself by actually working, making decisions and getting feedbacks from actual running. It also suggests one way to improve cost estimation by "Cost Model Bootstrapping" process, the idea was to wait the optimizer model to converge then the cost model could be evolving too by learning from actual latencies. Third idea of this paper is using incremental learning to train the model to be able to perform on different optimization tasks: join order selection, index selection, join operator selection, aggregate operator selection.
 
 More research focuses on specific challenges to be solved in specific areas
 
@@ -50,27 +53,32 @@ Join ordering could be very critical to query performance. These are the interes
 
 *  [Learned Cardinalities: Estimating Correlated Joins with Deep Learning](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Learning%20to%20Optimize%20Join%20Queries%20With%20Deep%20Reinforcement%20Learning.pdf)(CIDR 2019)
 
+>
+
 *  [Estimating Join Selectivities using Bandwidth-Optimized Kernel Density Models](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Estimating%20Join%20Selectivities%20using%20Bandwidth-Optimized%20Kernel%20Density%20Models.pdf)(VLDB 2017)
+
+>
 
 * [Towards a Learning Optimizer for Shared Clouds](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Towards%20a%20Learning%20Optimizer%20for%20Shared%20Clouds.pdf) (PVLDB 2018)
 
-> This Microsoft paper present a machine learning approach for estimating intermediate cardinalities. This approach is to estimate cardinality at each point of a query graph by using many small models (instead of one giant model), and incorporate this approach with optimizer in production via offline workload analysis, parallel training, and annotations for future queries.
+> This Microsoft paper presents a machine learning approach for estimating intermediate cardinalities. This approach is to estimate cardinality at each point of a query graph by using many small models (instead of one giant model), and incorporate this approach with optimizer in production via offline workload analysis, parallel training, and annotations for future queries.
 
-### 3, Index Selection or Creation 
 
-### 4, Data structure, Data Layout/Format
+### 3, Data structure, Data Layout/Format
 
 * [The Case for Learned Index Structures](https://github.com/chunhui-shi/smart-compute/blob/master/paper/The%20Case%20for%20Learned%20Index%20Structures.pdf) (SIGMOD 2018, google)
+
+> This google paper about learned index is the first effort that try to replace a basic database component with learned models. The ideas and results are mentioned in the SageDB paper.
 
 * [The Data Calculator∗ - Data Structure Design and Cost Synthesis from First Principles and Learned Cost Models](https://github.com/chunhui-shi/smart-compute/blob/master/paper/The%20Data%20Calculator%E2%88%97%20-%20Data%20Structure%20Design%20and%20Cost%20Synthesis%20from%20First%20Principles%20and%20Learned%20Cost%20Models.pdf) (SIGMOD 2018, Harvard)
 
 > A set of design primitives is defined for data layout; the computation cost model could be learned to adapt to hardware and data profiles.
 
-### 5, Execution
+### 4, Execution
 
 * [Using Machine Learning to Optimize Parallelism in Big Data Applications](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Using%20Machine%20Learning%20to%20Optimize%20Parallelism%20in%20Big%20Data%20Applications.pdf)(Future Gener. Comput. Syst. 2017)
 
->
+> 
 
 * [Database Learning- Toward a Database that Becomes Smarter Every Time](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Database%20Learning-%20Toward%20a%20Database%20that%20Becomes%20Smarter%20Every%20Time.pdf) (SIGMOD 2017)
 
@@ -78,6 +86,7 @@ Join ordering could be very critical to query performance. These are the interes
 
 * [Cuttlefish: A Lightweight Primitive for Adaptive Query Processing](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Cuttlefish-%20A%20Lightweight%20Primitive%20for%20Adaptive%20Query%20Processing.pdf) ()
 
+>
 
 ## Resource/Workload Prediction & Management, Scheduler
 
