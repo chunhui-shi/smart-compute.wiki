@@ -33,7 +33,14 @@ The extreme(ideal) is to use a deep learning model to replace traditional optimi
 
 * [Towards a Hands-Free Query Optimizer through Deep Learning](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Towards%20a%20Hands-Free%20Query%20Optimizer%20through%20Deep%20Learning.pdf) [CIDR 2019]
 
-> This vision paper discusses possible solutions to two challenges when apply DL technology to optimizer: DRL requires large training data and especially the training requires providing rewards which is usually latency of a query which is expensive to collect; the query plan search space is so huge that a naive application of DRL could not address many aspects, e.g. join order enumeration, capture physical operator and access path choosing. This paper reviews [reJOIN](), a DRL based join order enumerator which can help to reduce search space but the cost of training DRL model is huge, e.g. 72 hours of training. This paper suggests using 'learning from demonstration' to solve the training requirements which is to have the model to mimic an "expert" (e..g. current traditional optimizer) and if the model could mimic the expert well it could start to evolve itself by actually working, making decisions and getting feedbacks from actual running. It also suggests one way to improve cost estimation by "Cost Model Bootstrapping" process, the idea was to wait the optimizer model to converge then the cost model could be evolving too by learning from actual latencies. Third idea of this paper is using incremental learning to train the model to be able to perform on different optimization tasks: join order selection, index selection, join operator selection, aggregate operator selection.
+> This vision paper discusses possible solutions to two challenges when apply DL technology to optimizer: DRL requires large training data and especially the training requires providing rewards which is usually latency of a query and it is expensive to collect; the query plan search space is so huge that a naive application of DRL could not address many aspects, e.g. join order enumeration, capture physical operator and access path choosing. 
+>
+>
+>This paper reviews [reJOIN](), a DRL based join order enumerator which can help to reduce search space but the cost of training DRL model is huge, e.g. 72 hours of training. This paper suggests using 'learning from demonstration' to solve the training requirements which is to have the model to mimic an "expert" (e..g. current traditional optimizer) and if the model could mimic the expert well it could start to evolve itself by actually working, making decisions and getting feedbacks from actual running. It also suggests one way to improve cost estimation by "Cost Model Bootstrapping" process, the idea was to wait the optimizer model to converge then the cost model could be evolving too by learning from actual latencies. Third idea of this paper is using incremental learning to train the model to be able to perform on different optimization tasks: join order selection, index selection, join operator selection, aggregate operator selection.
+
+*[SkinnerDB: Regret Bounded Query Evaluation via Reinforcement Learning](https://github.com/chunhui-shi/smart-compute/blob/master/paper/SkinnerDB-%20Regret-Bounded%20Query%20Evaluation%20via%20Reinforcement%20Learning.pdf) (VLDB 2018)
+
+>SkinnerDB is a novel DB system which tries to find out which plan is the best by running small piece workload for each candidate plan to find out which plan is the best.
 
 More research focuses on specific challenges to be solved in specific areas
 
@@ -78,7 +85,7 @@ Join ordering could be very critical to query performance. These are the interes
 
 * [Using Machine Learning to Optimize Parallelism in Big Data Applications](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Using%20Machine%20Learning%20to%20Optimize%20Parallelism%20in%20Big%20Data%20Applications.pdf)(Future Gener. Comput. Syst. 2017)
 
-> 
+> To recommend optimal parallelization settings for applications, a model was developed to learn system and applications metrics observed in previous executions, to detect and explain correlations between performance and parallelism. This paper chose regression algorithms like LASSO, Bayesian Ridge, Boosted Tree(best performance in experiments of this paper) as the machine learning approach, etc. instead of Deep Learning. The result is 11% resource saving and after collecting more information from first runs the improvement could be 50% for the case of connected component with 11GB.
 
 * [Database Learning- Toward a Database that Becomes Smarter Every Time](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Database%20Learning-%20Toward%20a%20Database%20that%20Becomes%20Smarter%20Every%20Time.pdf) (SIGMOD 2017)
 
