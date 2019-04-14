@@ -42,7 +42,7 @@ The extreme(ideal) is to use a deep learning model to replace traditional optimi
 
 >SkinnerDB is a novel DB system which tries to find out which plan is the best by running small piece workload for each candidate plan to find out which plan is the best.
 
-### [Neo: A Learned Query Optimizer](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Neo-%20A%20Learned%20Query%20Optimizer.pdf)(https://arxiv.org/abs/1904.03711)
+### [Neo: A Learned Query Optimizer](https://github.com/chunhui-shi/smart-compute/blob/master/paper/Neo-%20A%20Learned%20Query%20Optimizer.pdf) [(arxiv.org)](https://arxiv.org/abs/1904.03711)
 
 > Neo is the first end-to-end optimizer in which every components are replaced by learning models: query representation, cost model, plan search strategy, cardinality estimation. The limitations of this work are: it requires a-priori knowledge of all query rewrite rules; operator types are limited to project, select, equi-join, aggregate; and cannot generalized from database to databases since the features are specific to a set of tables.
 
