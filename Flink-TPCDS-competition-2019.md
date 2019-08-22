@@ -1,12 +1,15 @@
-赛题背景
+### 赛题背景
+
 性能是数据库系统追求的永恒目标，为此人们在软件和硬件上都做了大量的工作，而业界已经有成熟的测试标准集TPC-DS来检验这些优化。 近一段时间，Apache Flink作为一个统一的计算引擎，在SQL以及批处理的支持上做了大量的优化和完善，吸引了越来越多的关注；全新英特尔® 傲腾™ 数据中心级持久内存重新定义了传统的架构，在内存密集型工作负载、虚拟机密度和快速存储容量方面具有突破性的性能水平。本题结合Apache Flink和英特尔® 傲腾™ 数据中心级持久内存（后文简称DCPMM），优化软件系统和利用硬件的特征，追求TPC-DS测试集的最优性能。
 
 
 赛题说明
+
 Flink团队提供用于比赛的Flink分支，选手进行Flink 代码优化以提升Flink SQL执行效率， 组委会提供Benchmark工具 供选手自行测试， 比赛阶段，选手将最终优化后的Flink代码打包，通过天池平台提交，天池平台会使用相同的性能测评工具，进行评测、排名。
 
 
-赛题要求
+### 赛题要求
+
 比赛使用的测试数据集为100G，用户自行用Benchmark工具生成，生成数据集的随机因子组委会不公开。
 比赛使用SQL query为TPC-DS工具生成的99个SQL(含变种SQL)，共计103个，组委会从中选择20条SQL进行评测。
 选手可以进行SQL优化，执行Plan算子优化，引擎优化，调度优化，数据传输优化等，以便让SQL作业执行更快速。
@@ -14,6 +17,7 @@ Flink团队提供用于比赛的Flink分支，选手进行Flink 代码优化以�
 组委会保留对赛题修改的权利。
 
 比赛流程
+
 1.选手从Flink分支拉取Flink代码进行优化。
 2.选手从Benchmark工具 获取query。
 3.选手通过Benchmark工具 生成测试数据，建议利用将数据转换成parquet格式以获取更好的性能。
@@ -21,8 +25,10 @@ Flink团队提供用于比赛的Flink分支，选手进行Flink 代码优化以�
 5.选手将优化后的代码打包提交天池平台。
 
 
-详细说明
-1.工程结构
+### 详细说明
+
+1. 工程结构
+
 一共两个工程，建议工程组织：
 
     +--/home
@@ -55,11 +61,12 @@ flink工程目录不做细讲，flink-community-perf 工程目录结构如下：
          +--/tpc-ds-tool  
          +--/tpc-ds-tool-mac             
 
-2.工程代码：
+2. 工程代码：
+
 Flink比赛使用分支：Flink代码是从社区apache/flink代码拉取分支，并根据比赛需要新增了一些feature和bug修复，请所有选手基于这份代码进行优化 Benchmark工具: Flink 用来做TPC-DS性能测试的工具，提供生成数据集、生成测试query，同时提供了数据集从CSV转parquet的功能，Benchmark工具中有TPC-DS全量99个SQL。
 
 
-3.生成数据集和query
+3. 生成数据集和query
 (1) 编译最新的tpc-ds tools(v2.11.0), 命令:
 
 cd flink-community-perf/resource/tpcds
@@ -71,15 +78,15 @@ cd flink-community-perf/resource/tpcds
 sh compileTpcdsMac.sh
 
 (2) 指定 scaleFactor(GB) 和 RNGSEED (随机种子) 生成测试数据,默认:
-
+`
 cd flink-community-perf/resource/tpcds/datagen
 sh generateTpcdsData.sh 1 0  
-
+`
 测试数据集可以适当小些，数据位于flink-community-perf/resource/tpcds/datagen/data下
 
 (3) 生成query,提供了全量99个query位于 flink-community-perf/resource/tpcds/querygen/queries下，其中 SF1包含两个测试SQL,SF100包含全量99个SQL
 
-4.优化FlinK代码
+4. 优化FlinK代码
 (1) 拉取比赛使用的Flink代码tpcds-master,命令:
 
     cd /home/hadoop/flink
@@ -88,6 +95,7 @@ sh generateTpcdsData.sh 1 0
     git checkout tpcds-master
 
 (2) 优化
+
 也是比赛最主要的部分， 优化Flink代码和配置，包含但不限于以下模块：
 SQL 优化，优化出更合理的SQL执行Plan。
 算子优化， 优化出更高效的SQL执行算子。
@@ -110,7 +118,8 @@ tar --exclude=flink-1.9-tpcds-master/opt/ -zcvf flink-1.9-tpcds-master.tar.gz fl
 upload your flink-1.10-SNAPSHOT.tar.gz to Tanchi
     
 
-5.性能评测
+5. 性能评测
+
 选手可以在本地IDE中进行测试，也可以在选手自己的集群上进行测试：
 
 5.1 本地 Intellij 测试:
@@ -295,14 +304,19 @@ cd /home/hadoop/flink-community-perf/bin
 执行格式转换作业
 
 sh runParquetConvertTool.sh SF=10
+
 赛段赛题及解读
+
 初赛
+
 在给定的非DCPMM机器环境下，优化Flink系统及运行参数，对给定的TPC-DS query按照指定的顺序执行，循环一次。
 
 复赛
+
 使用包含DCPMM硬件的机器，要求参赛队伍基于DCPMM进一步探索并实现可能的优化途径。
 
 评分机制
+
 最终评分按照计时的总时间来评估。
 
 非计时阶段
