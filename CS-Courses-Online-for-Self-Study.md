@@ -1,0 +1,21 @@
+A collection of online CS classes' resources
+
+### Computer Architecture (System)
+* Computer System [CMU Class](https://csapp.cs.cmu.edu/3e/students.html)
+### Operating System
+* Operating System Engineering [MIT Class Schedule](https://pdos.csail.mit.edu/6.828/2021/schedule.html) [Text Book](https://pdos.csail.mit.edu/6.828/2021/xv6/book-riscv-rev2.pdf) 
+### Software Engineering
+* MIT Software Construction [MIT Class](https://web.mit.edu/6.031/www/sp22/)
+### Compiler
+* Stanford [Compilers - CS143](https://web.stanford.edu/class/cs143/)
+### Database
+* CMU [Intro to Database](https://15445.courses.cs.cmu.edu/fall2022/schedule.html)
+### Distributed , Parallel Computing
+* MIT [Distributed Systems](https://pdos.csail.mit.edu/6.824/schedule.html)
+* Stanford - Parallel Computing [Course](https://gfxcourses.stanford.edu/cs149/fall24), [github for assignments](https://github.com/stanford-cs149)
+### Security
+* MIT [Computer Security](https://css.csail.mit.edu/6.858/2022/)
+### AI, Machine Learning
+* CMU [Deep Learning Systems](https://dlsyscourse.org/lectures/)
+* Stanford [Natural Language Processing](https://web.stanford.edu/class/cs224n/index.html)
+
