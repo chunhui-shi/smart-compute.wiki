@@ -2,6 +2,7 @@ A collection of online CS classes' resources
 
 ### Computer Architecture (System)
 * Computer System [CMU Class](https://csapp.cs.cmu.edu/3e/students.html)
+* Computer Systems: A Programmer's Perspective [Textbook](https://github.com/chunhui-shi/smart-compute/blob/master/storage/CSAPP_2016.pdf)
 ### Operating System
 * Operating System Engineering [MIT Class Schedule](https://pdos.csail.mit.edu/6.828/2021/schedule.html) [Text Book](https://pdos.csail.mit.edu/6.828/2021/xv6/book-riscv-rev2.pdf) 
 ### Software Engineering
