@@ -4,7 +4,9 @@ A collection of online CS classes' resources
 * CSAPP [CMU Class student site](https://csapp.cs.cmu.edu/3e/students.html),
   Textbook: [Computer Systems: A Programmer's Perspective edition 3](https://github.com/chunhui-shi/smart-compute/blob/master/storage/CSAPP_2016.pdf),
  Schedule: [(class site, with slides, etc)](https://www.cs.cmu.edu/~213/schedule.html),
- Lab [Labs for CSAPP](https://csapp.cs.cmu.edu/3e/labs.html)
+ Lab [Labs for CSAPP](https://csapp.cs.cmu.edu/3e/labs.html),
+ Lecture [Video On Youtube](https://www.youtube.com/watch?v=i3usO4RZ898&list=PL3swII2vlVoXiqUBV524pKEsP1iBN4UBU)
+
 ### Operating System
 * Operating System Engineering [MIT Class Schedule](https://pdos.csail.mit.edu/6.828/2021/schedule.html) [Text Book](https://pdos.csail.mit.edu/6.828/2021/xv6/book-riscv-rev2.pdf) 
 ### Software Engineering
