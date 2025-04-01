@@ -7,11 +7,14 @@ A collection of online CS classes' resources
  Lab [Labs for CSAPP](https://csapp.cs.cmu.edu/3e/labs.html),
  Lecture [Video On Youtube](https://www.youtube.com/watch?v=i3usO4RZ898&list=PL3swII2vlVoXiqUBV524pKEsP1iBN4UBU)
 
+### Software Engineering
+* CMU [2024, Principles of Software Construction Objects, Design, and Concurrency](https://github.com/chunhui-shi/s2024)
+* MIT Software Construction [MIT Class](https://web.mit.edu/6.031/www/sp22/)
+
 ### Operating System
 * Operating System Engineering [MIT Class Schedule](https://pdos.csail.mit.edu/6.828/2021/schedule.html), XV6 Ref [xv6, a teaching OS](https://pdos.csail.mit.edu/6.828/2021/xv6/book-riscv-rev2.pdf) 
 * 15-410, Operating System Design and Implementation [CMU 15-410 2020](https://www.cs.cmu.edu/~410-s20/), Text Book [Operating-System-Concepts](https://github.com/chunhui-shi/smart-compute/blob/master/storage/Operating-System-Concepts-10th-2018.pdf)
-### Software Engineering
-* MIT Software Construction [MIT Class](https://web.mit.edu/6.031/www/sp22/)
+
 ### Compiler
 * Stanford [Compilers - CS143](https://web.stanford.edu/class/cs143/)
 ### Database
