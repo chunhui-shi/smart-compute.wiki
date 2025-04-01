@@ -9,6 +9,7 @@ A collection of online CS classes' resources
 
 ### Operating System
 * Operating System Engineering [MIT Class Schedule](https://pdos.csail.mit.edu/6.828/2021/schedule.html) [Text Book](https://pdos.csail.mit.edu/6.828/2021/xv6/book-riscv-rev2.pdf) 
+* 15-410, Operating System Design and Implementation [CMU 15-410 2020](https://www.cs.cmu.edu/~410-s20/)
 ### Software Engineering
 * MIT Software Construction [MIT Class](https://web.mit.edu/6.031/www/sp22/)
 ### Compiler
