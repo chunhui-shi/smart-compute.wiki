@@ -8,7 +8,7 @@ A collection of online CS classes' resources
  Lecture [Video On Youtube](https://www.youtube.com/watch?v=i3usO4RZ898&list=PL3swII2vlVoXiqUBV524pKEsP1iBN4UBU)
 
 ### Operating System
-* Operating System Engineering [MIT Class Schedule](https://pdos.csail.mit.edu/6.828/2021/schedule.html) [Text Book](https://pdos.csail.mit.edu/6.828/2021/xv6/book-riscv-rev2.pdf) 
+* Operating System Engineering [MIT Class Schedule](https://pdos.csail.mit.edu/6.828/2021/schedule.html) [RISC Book](https://pdos.csail.mit.edu/6.828/2021/xv6/book-riscv-rev2.pdf) 
 * 15-410, Operating System Design and Implementation [CMU 15-410 2020](https://www.cs.cmu.edu/~410-s20/)
 ### Software Engineering
 * MIT Software Construction [MIT Class](https://web.mit.edu/6.031/www/sp22/)
