@@ -5,7 +5,7 @@ A collection of online CS classes' resources
   Textbook: [Computer Systems: A Programmer's Perspective edition 3](https://github.com/chunhui-shi/smart-compute/blob/master/storage/CSAPP_2016.pdf),
  Schedule: [(class site, with slides, etc)](https://www.cs.cmu.edu/~213/schedule.html),
  Lab [Labs for CSAPP](https://csapp.cs.cmu.edu/3e/labs.html),
- Lecture [Video On Youtube](https://www.youtube.com/watch?v=i3usO4RZ898&list=PL3swII2vlVoXiqUBV524pKEsP1iBN4UBU)
+ Lecture [Video On Youtube](https://www.youtube.com/watch?v=cEFXuhPm65k&list=PLtv4PQFH2yMas_SCMTEaE4eUIWWWiwISj)
 
 ### Software Engineering
 * CMU [2024, Principles of Software Construction Objects, Design, and Concurrency](https://github.com/chunhui-shi/s2024)
